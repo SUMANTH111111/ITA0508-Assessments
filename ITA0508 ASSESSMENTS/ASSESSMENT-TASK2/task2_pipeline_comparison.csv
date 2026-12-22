@@ -1,0 +1,4 @@
+Pipeline,Accuracy,Mean time ms/image,Output
+Low-level only,0.25,0.8937234499796887,OK / DEFECT
+Low + mid-level,0.25,4.7417542250116185,OK / DEFECT
+Low + mid + high (SVM),1.0,0.1078146000054403,OK / missing / broken / wrong_colour
